@@ -1,0 +1,11 @@
+#IDE
+.idea
+
+target
+neardev
+.env
+
+# OS X
+.DS_Store
+.vscode
+res
